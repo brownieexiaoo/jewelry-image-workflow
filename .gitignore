@@ -29,3 +29,6 @@ build/
 *.log
 .env
 .env.*
+
+# Local promo video workspace (never committed or published)
+/promo-video/
